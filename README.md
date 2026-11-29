@@ -1010,6 +1010,15 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/ukanth/afwall/)
 - [ ] Official page
 
+### BakaBlocker
+
+<img alt="BakaBlockerIcon" height="64" src="https://gitlab.com/YKupriyanov/BakaBlocker/-/raw/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitLab](https://gitlab.com/YKupriyanov/BakaBlocker) / [Codeberg](https://codeberg.org/11010001101001/BakaBlocker)
+- [ ] Official page
+
 ## Flash Cards
 
 ### AnkiDroid
