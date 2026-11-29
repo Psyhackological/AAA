@@ -1406,6 +1406,15 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/deltachat/deltachat-android)
 - [x] [Official page](https://delta.chat/en/)
 
+### Null Messenger
+
+<img alt="NullMessengerIcon" height="64" src="https://gitlab.com/YKupriyanov/NullMessenger/-/raw/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitLab](https://gitlab.com/YKupriyanov/NullMessenger) / [Codeberg](https://codeberg.org/11010001101001/NullMessenger)
+- [ ] Official page
+
 ## Keyboard
 
 ### HeliBoard :heart:
