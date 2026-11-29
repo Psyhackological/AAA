@@ -254,7 +254,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [Google Play](https://play.google.com/store/apps/details?id=ai.offgridmobile)
 - [ ] F-Droid
 - [x] [GitHub](https://github.com/off-grid-ai/OGAM)
-- [x] [App Store](https://apps.apple.com/in/app/off-grid-on-device-ai/id6740649499)
+- [x] [App Store](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882)
 
 ### whoBIRD
 
