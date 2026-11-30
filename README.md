@@ -2915,6 +2915,17 @@ Currently being reworked as Neo Launcher.
 - [x] [GitHub](https://github.com/JunkFood02/Seal)
 - [ ] Official page
 
+### ComfortDL
+
+<img alt="ComfortDLIcon" height="64" src="https://raw.githubusercontent.com/d-gibr1l/ComfortDL/main/icon.svg">
+
+> Free, open-source downloader for videos, photo galleries and music from YouTube, Instagram, X, Reddit, Spotify and thousands more sites, built on yt-dlp, gallery-dl and Instaloader.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/d-gibr1l/ComfortDL)
+- [x] [Official page](https://d-gibr1l.github.io/ComfortDL/)
+
 ## Special thanks to
 
 ### AWESOME PEOPLE that developed or still develops this AWESOME SOFTWARE
