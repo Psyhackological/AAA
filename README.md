@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **278** 🎉
 
 ### Contents
 
@@ -568,6 +568,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://f-droid.org/en/packages/ws.xsoh.etar/)
 - [x] [GitHub](https://github.com/Etar-Group/Etar-Calendar)
 - [ ] Official page
+
+### KashCake
+
+<img alt="KashCakeIcon" height="64" src="https://raw.githubusercontent.com/OneKashLabs/KashCake/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> Birthday and anniversary reminders from your contacts, with a home-screen widget. No internet access and no account.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/OneKashLabs/KashCake)
+- [x] [Official page](https://kashcake.onekash.org)
 
 ### KashCal
 
@@ -1899,6 +1910,17 @@ Currently being reworked as Neo Launcher.
 - [x] [F-Droid](https://mobileapp.bitwarden.com/fdroid/)
 - [x] [GitHub](https://github.com/bitwarden/mobile)
 - [x] [Official page](https://bitwarden.com/)
+
+### KashPass
+
+<img alt="KashPassIcon" height="64" src="https://raw.githubusercontent.com/OneKashLabs/KashPass/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> KeePass client that opens and saves a KDBX 4 file through the Android file picker, so the vault can stay in Google Drive. No network access.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/OneKashLabs/KashPass)
+- [x] [Official page](https://kashpass.onekash.org)
 
 ### Keepass2Android
 
