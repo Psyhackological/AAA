@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -2914,6 +2914,17 @@ Currently being reworked as Neo Launcher.
 - [x] [F-Droid](https://f-droid.org/en/packages/com.junkfood.seal/)
 - [x] [GitHub](https://github.com/JunkFood02/Seal)
 - [ ] Official page
+
+### Mixtape
+
+<img alt="MixtapeIcon" height="64" src="https://raw.githubusercontent.com/emllegrand/mixtape/main/docs/logos/mixtape.svg">
+
+> Saves videos shared from Instagram, TikTok, YouTube and other yt-dlp sites into playlists and plays them back to back offline, as video or audio only. The hidden side: a private space for the playlists you'd rather keep to yourself. Move a playlist there and it disappears from the home screen, the share menu, the phone's gallery and the notifications. To get in, long-press the logo, then use your fingerprint.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/emllegrand/mixtape)
+- [x] [Official page](https://mymixtape.app/)
 
 ## Special thanks to
 
