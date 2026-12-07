@@ -1408,7 +1408,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 
 ### Null Messenger
 
-<img alt="NullMessengerIcon" height="64" src="https://gitlab.com/YKupriyanov/NullMessenger/-/raw/main/fastlane/metadata/android/en-US/images/icon.png">
+<img alt="NullMessengerIcon" height="64" src="https://gitlab.com/YKupriyanov/NullMessenger/-/raw/main/assets/icon_null_messenger.png">
 
 - [ ] Google Play
 - [ ] F-Droid
