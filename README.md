@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -2211,6 +2211,17 @@ Currently being reworked as Neo Launcher.
 - [ ] Official page
 
 ## Terminal Emulator
+
+### BroCode Linux
+
+<img alt="BroCodeLinuxIcon" height="64" src="https://raw.githubusercontent.com/localhost-server/brocode-linux/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> Self-contained Ubuntu 24.04.5 LTS ARM64 Linux terminal for Android — standalone APK with zero root, zero-root Vulkan 1.3 GPU compute, native Android audio bridge, dynamic sensors/Camera2, Wi-Fi SSH tab mirroring, persistent PC tab reconnect, AMOLED 0%–100% transparent UI, and a 13-tool MCP plugin.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/localhost-server/brocode-linux)
+- [x] [Official page](https://localhost-server.github.io/brocode-linux/)
 
 ### Termux :heart:
 
