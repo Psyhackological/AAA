@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1846,6 +1846,17 @@ Currently being reworked as Neo Launcher.
 - [x] [F-Droid](https://f-droid.org/en/packages/org.fossify.notes/)
 - [x] [GitHub](https://github.com/FossifyOrg/Notes)
 - [x] [Official page](https://www.fossify.org/)
+
+### Untitled Notes
+
+> Notes, tasks and groceries in one app; reminders, widgets and a pinned task list, all offline with no account.
+
+<img alt="UntitledNotesIcon" height="64" src="https://raw.githubusercontent.com/untitledapps/notes/main/docs/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/untitledapps/notes)
+- [ ] Official page
 
 ## OCR
 
