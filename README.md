@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1252,6 +1252,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://f-droid.org/packages/dev.corruptedark.diditakemymeds)
 - [x] [GitHub](https://github.com/CorruptedArk/did-i-take-my-meds)
 - [ ] Official page
+
+### Kateki
+
+> Local-first nutrition notebook with natural-language/photo meal logging (BYOK), grounded USDA & Open Food Facts math, on-device ZXing barcode scanning, and adaptive TDEE phase coaching.
+
+<img alt="KatekiIcon" height="64" src="https://raw.githubusercontent.com/antomanc/kateki/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/antomanc/kateki)
+- [x] [Official page](https://kateki.antomanc.com/)
 
 ### Medic Log
 
