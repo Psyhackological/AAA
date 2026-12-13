@@ -1780,6 +1780,17 @@ Currently being reworked as Neo Launcher.
 - [x] [GitHub](https://github.com/kurupdevs/KuruBeats)
 - [x] [Official page](https://kurupdevs.github.io/kurubeats.html)
 
+### Tarane
+
+> Native GPL-3.0 YouTube Music & podcast client for Android with a Rust core, offline multilingual hands-free voice assistant (Tansen), word-by-word karaoke lyrics, Listen Together rooms, offline downloads, and Android Auto.
+
+<img alt="TaraneIcon" height="64" src="https://raw.githubusercontent.com/manish0467/tarane/main/docs/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/manish0467/tarane)
+- [x] [Official page](https://tarane.gettarane.workers.dev)
+
 ## Music Scrobbler
 
 ### Pano Scrobbler :heart:
