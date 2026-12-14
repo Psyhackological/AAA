@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1243,6 +1243,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [Official page](https://accrescent.app/)
 
 ## Health
+
+### Annapurna
+
+> Offline-first family cookbook, 7-day meal planner, pantry-matched grocery list & hands-free kitchen assistant with Material 3 Spice Themes.
+
+<img alt="AnnapurnaIcon" height="64" src="https://raw.githubusercontent.com/ShashankS1011/Annapurna/master/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/ShashankS1011/Annapurna)
+- [ ] Official page
 
 ### Did I Take My Meds?
 
