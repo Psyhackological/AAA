@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -353,6 +353,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://f-droid.org/pl/packages/deltazero.amarok.foss/)
 - [x] [GitHub](https://github.com/deltazefiro/Amarok-Hider)
 - [x] [Official page](https://deltazefiro.github.io/Amarok-doc/)
+
+### Mohnish Island
+
+> Dynamic Island-style live-activity pill for Android: music, calls, charging with live watts, timers, navigation and downloads in one pill at the top of the screen. Free and open source (MIT), no ads, no tracking, and no INTERNET permission. Android 9+.
+
+<img alt="MohnishIslandIcon" height="64" src="https://raw.githubusercontent.com/mohnish-ydv/mohnish-island/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [x] [F-Droid](https://mohnish-ydv.github.io/mohnish-island-fdroid/repo)
+- [x] [GitHub](https://github.com/mohnish-ydv/mohnish-island)
+- [x] [Official page](https://mohnish-ydv.github.io/mohnish-island/)
 
 ## Anime & Manga
 
