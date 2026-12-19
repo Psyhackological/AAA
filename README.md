@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -277,6 +277,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://f-droid.org/en/packages/com.slavabarkov.tidy/)
 - [x] [GitHub](https://github.com/slavabarkov/tidy)
 - [ ] Official page
+
+### codex go
+
+> Native ARM64 Codex CLI on Android with an on-device Skydive-class background VirtualDisplay automation engine — runs real Android apps via 1-tap Shizuku or Wireless ADB (no PC, no cloud VM, no root) with live BYOK multi-model switching.
+
+<img alt="codexGoIcon" height="64" src="https://raw.githubusercontent.com/chongyangzhang92-hub/codex-go/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/chongyangzhang92-hub/codex-go)
+- [x] [Official page](https://solnext.app/)
 
 ## Alarm
 
