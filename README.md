@@ -1253,6 +1253,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/CorruptedArk/did-i-take-my-meds)
 - [ ] Official page
 
+### Dusk
+
+<img alt="DuskIcon" height="64" src="https://raw.githubusercontent.com/Tacosknight/Dusk/main/assets/icon/dusk_logo.png">
+
+> 100% offline, pure-black AMOLED migraine, chronic pain & medication tracker built for photophobia. Features 1-Tap crisis logging (home widget & Quick Settings tile), preventive/acute stock tracking, and 1-page A4 PDF consultation reports. No account, no ads, no telemetry.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/Tacosknight/Dusk)
+- [x] [Official page](https://github.com/Tacosknight/Dusk/releases/tag/v1.2.0)
+
 ### Medic Log
 
 <img alt="MedicLogIcon" height="64" src="https://raw.githubusercontent.com/rh-id/a-medic-log/master/graphics/launcher.svg">
