@@ -278,6 +278,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/slavabarkov/tidy)
 - [ ] Official page
 
+### SkyPilot
+
+> Open-source, zero-telemetry on-device Android AI phone pilot — supports Gemini Live, OpenAI Realtime, Claude, OpenRouter, and 100% local Ollama/vLLM with 39 OS tools and code-enforced security.
+
+<img alt="SkyPilotIcon" height="64" src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [x] [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/omarourrami0-droid/skypilot-android)
+- [x] [GitHub](https://github.com/omarourrami0-droid/skypilot-android)
+- [x] [Official page](https://omarourrami0-droid.github.io/skypilot-android/)
+
 ## Alarm
 
 ### Clock :heart:
