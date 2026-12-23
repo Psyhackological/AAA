@@ -1459,6 +1459,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/Julow/Unexpected-Keyboard)
 - [ ] Official page
 
+### Gravity Keyboard
+
+<img alt="GravityKeyboardIcon" height="64" src="https://raw.githubusercontent.com/mdnightdev/pc-keyboard/master/res/mipmap-xxxhdpi/ic_keyboard.png">
+
+> Offline-first keyboard built for Termux/SSH workflows and daily English & Chinese typing. PC keys (Esc/Ctrl/arrows/F-keys) with terminal passthrough, English + Chinese (pinyin/zhuyin) input, glide typing, clipboard manager. No INTERNET permission.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/mdnightdev/pc-keyboard)
+- [ ] Official page
+
 ## Knowledge
 
 ### Atomic
