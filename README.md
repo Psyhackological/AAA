@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -317,6 +317,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [ ] Official page
 
 ## Android Customization
+
+### Custos
+
+<img alt="CustosIcon" height="64" src="https://raw.githubusercontent.com/E1DIGITALPF/Custos/master/website/icon.svg">
+
+> Keeps USB on charging only and shuts ADB down on rooted phones, with a panic mode started by pressing volume down 5 times. Requires root with Magisk. Prototype tested on Android 13.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/E1DIGITALPF/Custos)
+- [x] [Official page](https://custos.e1digital.xyz/)
 
 ### Magisk️
 
