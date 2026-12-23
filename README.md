@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -244,6 +244,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [Official page](https://exodus-privacy.eu.org/)
 
 ## AI
+
+### Alunan
+
+> On-device Android text-to-music studio generating 48 kHz stereo songs up to 4 minutes long using YuE2-3B and GGML/llama.cpp on Qualcomm Hexagon NPU, Vulkan GPU, or ARM64 CPU — fully offline, no account, no telemetry.
+
+<img alt="AlunanIcon" height="64" src="https://raw.githubusercontent.com/skipday-io/yue2-npu-android-alunan/main/assets/icon.svg">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/skipday-io/yue2-npu-android-alunan)
+- [ ] Official page
 
 ### Off Grid
 
