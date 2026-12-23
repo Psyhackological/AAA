@@ -280,7 +280,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 
 ### SkyPilot
 
-> Open-source, zero-telemetry on-device Android AI phone pilot — supports Gemini Live, OpenAI Realtime, Claude, OpenRouter, and 100% local Ollama/vLLM with 39 OS tools and code-enforced security.
+> Talk to your Android phone and it does the tapping, in your real apps. Finishes the task, checks the result, then stops. Works with a free Gemini key, OpenAI, Claude, OpenRouter, or Ollama on your own computer. Includes an MCP server for Claude Code and Cursor. MIT.
 
 <img alt="SkyPilotIcon" height="64" src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/fastlane/metadata/android/en-US/images/icon.png">
 
