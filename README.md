@@ -278,6 +278,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/slavabarkov/tidy)
 - [ ] Official page
 
+### SkyPilot
+
+> Talk to your Android phone and it does the tapping, in your real apps. Finishes the task, checks the result, then stops. Works with a free Gemini key, OpenAI, Claude, OpenRouter, or Ollama on your own computer. Includes an MCP server for Claude Code and Cursor. MIT.
+
+<img alt="SkyPilotIcon" height="64" src="https://raw.githubusercontent.com/omarourrami0-droid/skypilot-android/main/fastlane/metadata/android/en-US/images/icon.png">
+
+- [ ] Google Play
+- [x] [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/omarourrami0-droid/skypilot-android)
+- [x] [GitHub](https://github.com/omarourrami0-droid/skypilot-android)
+- [x] [Official page](https://omarourrami0-droid.github.io/skypilot-android/)
+
 ## Alarm
 
 ### Clock :heart:
