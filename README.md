@@ -1092,6 +1092,16 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 
 ## Games
 
+### Spam to Sats
+<img alt="SpamtoSats" height="64" src="https://raw.githubusercontent.com/SpamToSats/spam-to-sats/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> Free, open-source educational Bitcoin mining idle game with real SHA-1 and SHA-256d hashing, from Hashcash (1997) to Taproot. Works 100% offline with no ads, no IAP, and no tracking.
+
+- [x] [Google Play](https://play.google.com/store/apps/details?id=dev.hashatlas.game)
+- [x] [Source code](https://github.com/SpamToSats/spam-to-sats)
+- [x] [Official page](https://spamtosats.com)
+
+
 ### Mindustry
 
 <img alt="MindustryIcon" height="64" src="https://raw.githubusercontent.com/Anuken/Mindustry/master/android/ic_launcher-web.png">
