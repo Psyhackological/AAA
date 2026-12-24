@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **279** 🎉
 
 ### Contents
 
@@ -737,6 +737,16 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/amir1376/ab-download-manager)
 - [x] [Official page](https://abdownloadmanager.com)
 
+### Nabbo
+<img alt="Nabbo" height="64" src="https://raw.githubusercontent.com/saha-likhon/Nabbo/main/assets/nabbo-icon.png">
+
+> Free video and audio downloader for 1000+ websites, with playlist support. No ads, no account.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [Source code](https://github.com/saha-likhon/Nabbo)
+- [x] [Official page](https://getnabbo.asf.run/)
+
 ## Discord
 
 ### Aliucord
@@ -1437,6 +1447,16 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [GitHub](https://github.com/florisboard/florisboard)
 - [ ] Official page
 
+### Nokshi Keyboard
+<img alt="NokshiKeyboard" height="64" src="https://raw.githubusercontent.com/saha-likhon/Nokshi-Keyboard/main/assets/icon.png">
+
+> Free, ad-free Bengali keyboard with Avro phonetic, Jatiya and Probhat layouts, 160 themes, glide typing, built-in GIF and voice typing.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [Source code](https://github.com/saha-likhon/Nokshi-Keyboard)
+- [x] [Official page](https://getnokshi.asf.run/)
+
 ### Thumb-Key :heart:
 
 > A privacy-conscious Android keyboard made for your thumbs
@@ -1703,6 +1723,16 @@ Currently being reworked as Neo Launcher.
 - [x] [F-Droid](https://f-droid.org/en/packages/com.iven.musicplayergo/)
 - [x] [GitHub](https://github.com/enricocid/Music-Player-GO)
 - [ ] Official page
+
+### VEXONMUSIC
+<img alt="VEXONMUSIC" height="64" src="https://raw.githubusercontent.com/saha-likhon/VEXON-MUSIC/main/assets/icon.png">
+
+> Free offline music player with playlists, equalizer, lyrics, bookmarks and A-B loop. No ads, no account.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [Source code](https://github.com/saha-likhon/VEXON-MUSIC)
+- [x] [Official page](https://vexonmusic.asf.run/)
 
 ### Vinyl
 
