@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1210,6 +1210,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [ ] F-Droid
 - [x] [GitHub](https://github.com/NamanShergill/diohub)
 - [ ] Official page
+
+### Tentako
+
+<img alt="TentakoIcon" height="64" src="https://raw.githubusercontent.com/ProfessorEngineergit/tentako/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> Your GitHub inbox, reviews, code and Actions on Android. Works offline, no tracking.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/ProfessorEngineergit/tentako)
+- [x] [Official page](https://tentako.org)
 
 ## Google Play
 
