@@ -1215,7 +1215,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 
 <img alt="TentakoIcon" height="64" src="https://raw.githubusercontent.com/ProfessorEngineergit/tentako/main/fastlane/metadata/android/en-US/images/icon.png">
 
-> Your GitHub inbox, reviews, code and Actions on Android. Works offline, no tracking.
+> A beautiful, FOSS GitHub app to replace the official one. Arrange the tabs, build your own widgets, pick a theme.
 
 - [ ] Google Play
 - [ ] F-Droid
