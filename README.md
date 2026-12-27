@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -123,6 +123,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [VNC client](#vnc-client)
 - [VNC server](#vnc-server)
 - [Voice Recorder](#voice-recorder)
+- [VPN](#vpn)
 - [Wallet](#wallet)
 - [Weather](#weather)
 - [Wikipedia](#wikipedia)
@@ -2704,6 +2705,19 @@ Currently being reworked as Neo Launcher.
 - [x] [F-Droid](https://f-droid.org/en/packages/org.fossify.voicerecorder/)
 - [x] [GitHub](https://github.com/FossifyOrg/Voice-Recorder)
 - [x] [Official page](https://www.fossify.org/)
+
+## VPN
+
+### Carbon
+
+<img alt="CarbonIcon" height="64" src="https://raw.githubusercontent.com/sinamp00/Carbon/v4.2.1/docs/assets/icon.png">
+
+> Free, open-source Android VPN client for restricted networks with multiple connection methods, custom server configurations, per-app routing, and connection sharing without root. Some optional methods use third-party network services.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/sinamp00/Carbon)
+- [x] [Official page](https://sinamp00.github.io/Carbon/)
 
 ## Weather
 
