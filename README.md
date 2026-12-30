@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1493,6 +1493,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [ ] Official page
 
 ## Launcher
+
+### DastLauncher
+
+<img alt="DastLauncherIcon" height="64" src="https://raw.githubusercontent.com/danielsebesta/DastLauncher/main/docs/assets/brand/dast-icon-512.png">
+
+> A list-first Android launcher with a one-handed alphabet rail, offline search, and Material 3 Expressive. The app has no ads, account requirement, or internet permission.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [Source code](https://github.com/danielsebesta/DastLauncher)
+- [x] [Official page](https://dastlauncher.app/)
 
 ### Kvaesitso :heart:
 
