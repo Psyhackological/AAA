@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -244,6 +244,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [Official page](https://exodus-privacy.eu.org/)
 
 ## AI
+
+### Blorple
+
+> AI chat that runs open models on your phone or connects to your own Ollama server. Ask questions about your PDFs. No account, no ads.
+
+<img alt="BlorpleIcon" height="64" src="https://raw.githubusercontent.com/blorpleapp/blorple/main/assets/branding/app/blorple-logo-256.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/blorpleapp/blorple)
+- [x] [Official page](https://www.blorple.app)
 
 ### Off Grid
 
