@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **275** 🎉
+**AWESOME** apps counter: **273** 🎉
 
 ### Contents
 
@@ -1369,24 +1369,6 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://fdroid.getsession.org/)
 - [x] [GitHub](https://github.com/oxen-io/session-android)
 - [x] [Official page](https://getsession.org/)
-
-### Nekogram X
-
-<img alt="NekogramXIcon" height="64" src="https://raw.githubusercontent.com/NekogramX/NekoX/master/TMessagesProj/src/main/res/mipmap-xxxhdpi/ic_launcher.png">
-
-- [ ] Google Play
-- [x] [F-Droid](https://f-droid.org/en/packages/nekox.messenger/)
-- [x] [GitHub](https://github.com/NekoX-Dev/NekoX)
-- [ ] Official page
-
-### OwlGram
-
-<img alt="OwlgramIcon" height="64" src="https://raw.githubusercontent.com/OwlGramDev/OwlGram/master/TMessagesProj/src/main/res/mipmap-xxhdpi/ic_launcher.png">
-
-- [ ] Google Play
-- [ ] F-Droid
-- [x] [GitHub](https://github.com/OwlGramDev/OwlGram)
-- [ ] Official page
 
 ### Delta Chat
 
