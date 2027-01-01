@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -811,6 +811,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [F-Droid](https://f-droid.org/en/packages/com.starry.myne/)
 - [x] [GitHub](https://github.com/Pool-Of-Tears/Myne)
 - [ ] Official page
+
+### SimplReed
+
+<img alt="SimplReedIcon" height="64" src="https://raw.githubusercontent.com/Luciogit26/SimplReed/main/icon.svg">
+
+> Lightweight, 100% offline, ad-free comic & eBook reader (PDF, CBR/RAR5, CBZ, EPUB, TXT) with direct USB OTG reading, library folder import, bookmarks, dark theme, and zero internet permission.
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/Luciogit26/SimplReed)
+- [x] [Official page](https://github.com/Luciogit26)
 
 ## Email
 
