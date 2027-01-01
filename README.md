@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -244,6 +244,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] [Official page](https://exodus-privacy.eu.org/)
 
 ## AI
+
+### CodeNomad
+
+> Open-source native Rust + Rune workspace for OpenCode V2 with direct paired HTTPS mobile remote access.
+
+<img alt="CodeNomadIcon" height="64" src="https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/images/CodeNomad-Icon.svg">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/NeuralNomadsAI/CodeNomad)
+- [x] [Official page](https://codenomad.neuralnomadsai.org/)
 
 ### Off Grid
 
