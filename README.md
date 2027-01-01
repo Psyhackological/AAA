@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -762,6 +762,17 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [ ] Official page
 
 ## Document Scanner
+
+### FairScan
+
+<img alt="FairScanIcon" height="64" src="https://raw.githubusercontent.com/pynicolas/FairScan/main/metadata/en-US/images/icon.png">
+
+> Scan documents quickly, easily and privately, and get a clean, shareable PDF with no manual adjustments.
+
+- [x] [Google Play](https://play.google.com/store/apps/details?id=org.fairscan.app)
+- [x] [F-Droid](https://f-droid.org/en/packages/org.fairscan.app/)
+- [x] [GitHub](https://github.com/pynicolas/FairScan)
+- [x] [Official page](https://fairscan.org/)
 
 ### OSS Document Scanner
 
