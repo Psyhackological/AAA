@@ -25,7 +25,7 @@ This is a list of `THE BEST FOSS apps` according to [us](https://github.com/Psyh
 - [x] Has dark theme
   > [More detailed explanation here.](RULES.md)
 
-**AWESOME** apps counter: **276** 🎉
+**AWESOME** apps counter: **277** 🎉
 
 ### Contents
 
@@ -1721,6 +1721,17 @@ Currently being reworked as Neo Launcher.
 - [x] [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.looker.howlmusic)
 - [x] [GitHub](https://github.com/Iamlooker/Howl)
 - [ ] Official page
+
+### LilyBloom Music
+
+> Free and open-source YouTube Music client with synced and karaoke lyrics, Listen Together rooms, a lyric video studio, and Android TV / Wear OS companions. Forked from BitChord with credit.
+
+<img alt="LilyBloomMusicIcon" height="64" src="https://raw.githubusercontent.com/21xthSerenade/LilyBloom-Music/main/app/src/main/ic_launcher-playstore.png">
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/21xthSerenade/LilyBloom-Music)
+- [x] [Official page](https://lilybloom-music.vercel.app/)
 
 ### Levyra
 
